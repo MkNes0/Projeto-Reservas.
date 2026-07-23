@@ -32,15 +32,17 @@ internal class Program
             Console.WriteLine("Digite a Idade do Cliente corretamente em numeros");
         }
     }
-    
-    
-    
-    
-    
-    
-    
-    
-    
+
+
+
+
+
+
+
+
+
     private static void Main(string[] args)
-    {}
+    {
+        
+    }
 }

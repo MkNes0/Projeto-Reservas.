@@ -26,7 +26,9 @@ public class ReservationContext : DbContext
         if  (!optionsBuilder.IsConfigured)
         {
             Env.Load();
-            optionsBuilder.UseSqlServer("CONNECTIONSTRING");
+            var CONNECTIONSTRING = Environment.GetEnvironmentVariable("CONNECTIONSTRING");
+            Console.WriteLine(CONNECTIONSTRING);
+            optionsBuilder.UseSqlServer(CONNECTIONSTRING);
         }
     }
 }
