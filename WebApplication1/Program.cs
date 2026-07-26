@@ -1,10 +1,15 @@
 using Microsoft.EntityFrameworkCore;
 using ReservasConsole.Data;
+using DotNetEnv;
+
+Env.Load("../ReservasConsole/.env");
 
 var builder = WebApplication.CreateBuilder(args);
 
+var connectionString = Environment.GetEnvironmentVariable("CONNECTIONSTRING");
+
 builder.Services.AddDbContext<ReservationContext>(options =>
-    options.UseSqlServer(builder.Configuration.GetConnectionString("ReservationConnection")));
+    options.UseSqlServer(connectionString));
 
 // Add services to the container.
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
@@ -23,5 +28,7 @@ if (app.Environment.IsDevelopment())
 }
 
 app.UseHttpsRedirection();
+app.UseAuthorization();
+app.MapControllers();
 
 app.Run();

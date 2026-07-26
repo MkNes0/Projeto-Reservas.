@@ -1,7 +1,7 @@
 ﻿namespace WebApplication1.DTOs;
 
-public class UpdateCostumerDTO
+public class CostumerDto
 {
-    public string Nome { get; set; }
+    public string NomeCliente { get; set; }
     public int Idade { get; set; }
 }
