@@ -2,6 +2,8 @@
 Microsoft Visual Studio Solution File, Format Version 12.00
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ReservasConsole", "ReservasConsole\ReservasConsole.csproj", "{3152BF0E-340C-4240-8372-2EDB468636DF}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebApplication1", "WebApplication1\WebApplication1.csproj", "{B95813B3-963F-4791-BA2E-5597AC9FBEC6}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -12,5 +14,9 @@ Global
 		{3152BF0E-340C-4240-8372-2EDB468636DF}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{3152BF0E-340C-4240-8372-2EDB468636DF}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{3152BF0E-340C-4240-8372-2EDB468636DF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B95813B3-963F-4791-BA2E-5597AC9FBEC6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B95813B3-963F-4791-BA2E-5597AC9FBEC6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B95813B3-963F-4791-BA2E-5597AC9FBEC6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B95813B3-963F-4791-BA2E-5597AC9FBEC6}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
