@@ -15,5 +15,8 @@ public class Table
         TableCapacity = tableCapacity;
         Occupied = false;
     }
-    
+
+    public Table()
+    {
+    }
 }

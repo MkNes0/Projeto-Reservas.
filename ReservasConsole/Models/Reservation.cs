@@ -9,5 +9,11 @@ public class Reservation
     public Table Table { get; set; }
     
     public DateTime ReservationDate { get; set; }
-    
+
+    public Reservation()
+    {}
 }
+
+
+
+

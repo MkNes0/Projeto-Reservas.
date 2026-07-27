@@ -202,8 +202,8 @@ internal class Program
                         Costumer = costumer,
                         Table = table,
                         ReservationDate = reservationDate,
-                        
                     };
+                    table.Occupied = true;
                     
                     db.Reservations.Add(reservartion);
                     db.SaveChanges();
@@ -229,7 +229,7 @@ internal class Program
             foreach (var r in reservations)
             {
                 Console.WriteLine($"Mesa: {r.TableNumber} ");
-                Console.WriteLine($"Cliente: {r.Costumer} ");
+                Console.WriteLine($"Cliente: {r.Costumer.CostumerName} ");
                 Console.WriteLine($"Data: {r.ReservationDate} ");
             }
         }
